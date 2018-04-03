@@ -28,6 +28,8 @@ The main aim of the project is to create a mean stack appllication and create mo
 
 ### LOGIN AND REGISTRATION PAGE
 
+Here the user should register the application in order to have access to the application. On providing the correct credentials the user can register the application. By giving those credentials the user can login application.  
+
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(170).png)
  
 
@@ -39,6 +41,8 @@ The main aim of the project is to create a mean stack appllication and create mo
 
 
 ### DETAILS SAVED INTO FIREBASE ACCOUNT
+
+When the user register the application the login credentials are saved into the firebase account.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(176).png)
  
