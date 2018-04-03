@@ -51,7 +51,7 @@ After login we are directed the main activity page where we have to upload the i
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(173).png)
  
 
-
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(171).png)
  
 ### OUTPUT DATA IS INSERTED INTO THE MONGODB ACCOUNT
 
