@@ -15,54 +15,64 @@ CLASS ID: 18
 The main aim of the project is to create a mean stack appllication and create mongodb account and insert data into the database. We  have used the location finder and clarify visual recognisation in this application and the data produced will be inserted into mondo db account.
 
 
-Created a new MongoDb account and created a new collected and user and activated the api key.
+### Created a new MongoDb account and created a new collected and user and activated the api key.
 
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(179).png)
  
 
-Inserted Mangodb URL into the code:
+### INSERTED MONGODB URL INTO THE CODE
 
- 
-
-
-Login and Registration page:
-
-
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(180).png)
  
 
 
+### LOGIN AND REGISTRATION PAGE
 
-
-
-
-
-
-Details saved into firebase account
-
-
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(170).png)
  
 
-Outputs:
+
+
+
+
+
+
+
+### DETAILS SAVED INTO FIREBASE ACCOUNT
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(176).png)
+ 
+
+### OUTPUTS
 
 After login we are directed the main activity page where we have to upload the image and on clicking the analysis we get the image details and these details are inserted into the mongodb account.
 
  
-
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(173).png)
  
 
 
  
+### OUTPUT DATA IS INSERTED INTO THE MONGODB ACCOUNT
 
-Output data is inserted into the mangodb.
-
- 
-
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(178).png) 
 
 
-Location output
 
- 
+### LOCATION OUTPUT
 
-Contributions 
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(172).png.) 
 
-Sushmanth 50
-Venkatesh 50
+### CONTRIBUTIONS 
+
+SUSHMANTH MAKKENA  50%
+
+VENKATESH PONDURI 50%
+
+### REFERENCES
+
+https://mlab.com/home
+
+https://console.firebase.google.com/
+
+https://www.youtube.com/
