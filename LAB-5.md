@@ -54,6 +54,7 @@ After login we are directed the main activity page where we have to upload the i
  
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(173).png)
  
+By clicking the upload button we are directed to select the image. On selecting image and uploading it we get the details of the image. These output details are automatically uploaded to mongodb account. 
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(171).png)
  
@@ -64,6 +65,8 @@ After login we are directed the main activity page where we have to upload the i
 
 
 ### LOCATION OUTPUT
+
+By clicking on the current location we get the location where we are. For the first time user click on the current location he must provide the location access. 
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(172).png)
 
