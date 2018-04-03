@@ -61,7 +61,7 @@ After login we are directed the main activity page where we have to upload the i
 
 ### LOCATION OUTPUT
 
-![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(172).png.) 
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-5/blob/master/DOCUMENTATION/Screenshot%20(172).png)
 
 ### CONTRIBUTIONS 
 
