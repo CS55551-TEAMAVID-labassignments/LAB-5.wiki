@@ -1,4 +1,4 @@
-LAB ASSIGNMENT 5
+## LAB ASSIGNMENT 5
 
 TEAM 9-2
 
@@ -10,6 +10,7 @@ SUSHMANTH  MAKKENA
 
 CLASS ID: 18
 
+***
 
 The main aim of the project is to create a mean stack appllication and create mongodb account and insert data into the database. We  have used the location finder and clarify visual recognisation in this application and the data produced will be inserted into mondo db account.
 
